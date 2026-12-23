@@ -1,0 +1,28 @@
+{
+  "methods": [
+    {
+      "method": "section",
+      "hit1": 10,
+      "hit1_percent": 83.33333333333333,
+      "hit3": 11,
+      "hit3_percent": 91.66666666666667
+    },
+    {
+      "method": "fixed",
+      "hit1": 10,
+      "hit1_percent": 83.33333333333333,
+      "hit3": 11,
+      "hit3_percent": 91.66666666666667
+    },
+    {
+      "method": "keyword",
+      "hit1": 5,
+      "hit1_percent": 41.666666666666664,
+      "hit3": 8,
+      "hit3_percent": 66.66666666666667
+    }
+  ],
+  "correct": 10,
+  "refusals": 3,
+  "threshold": 0.13817456376443962
+}
